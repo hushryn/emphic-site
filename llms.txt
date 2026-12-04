@@ -1,0 +1,17 @@
+# emphic
+
+> Команда разработки интеллектуального ПО и цифровых систем. Витрина содержит интерактивные демонстрации продуктов и описания инженерных решений.
+
+## Продукты
+
+- [Relay и Trace](https://hushryn.github.io/emphic-site/#software): оркестрация ИИ-агентов и анализ распределённых трассировок.
+
+## Инженерные кейсы
+
+- [Маршрутизация запросов между ИИ-агентами](https://hushryn.github.io/emphic-site/cases/agent-routing): обработка задач по типу запроса, Python и Redis.
+- [Веб-платформа событий в реальном времени](https://hushryn.github.io/emphic-site/cases/event-stream): возобновление потока по курсору, Next.js и PostgreSQL.
+- [Пайплайн проверки и нормализации данных](https://hushryn.github.io/emphic-site/cases/data-pipeline): валидация, карантин и повторная обработка, TypeScript и PostgreSQL.
+
+## Дополнительно
+
+- [Технический обзор](https://hushryn.github.io/emphic-site/llms-full.txt)
