@@ -2,4 +2,4 @@
 :HL["/emphic-site/_next/static/media/jetbrains_mono_cyrillic_wght_normal.p.0x7cg5h5x34js.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/emphic-site/_next/static/media/jetbrains_mono_latin_wght_normal.p.2rmhnsrc80fag.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ynW2yf0AFqVyDCCNPRFvy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"PICdE4TApafeqtmr4QpDW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
