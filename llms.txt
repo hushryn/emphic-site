@@ -1,17 +1,12 @@
-# emphic
+# Emphic
 
-> Команда разработки интеллектуального ПО и цифровых систем. Витрина содержит интерактивные демонстрации продуктов и описания инженерных решений.
+> Portfolio of hushryn, an AI developer and software engineer working on agents, bots, LLM workflows, and web products.
 
-## Продукты
+## Project
 
-- [Relay и Trace](https://hushryn.github.io/emphic-site/#software): оркестрация ИИ-агентов и анализ распределённых трассировок.
-
-## Инженерные кейсы
-
-- [Маршрутизация запросов между ИИ-агентами](https://hushryn.github.io/emphic-site/cases/agent-routing): обработка задач по типу запроса, Python и Redis.
-- [Веб-платформа событий в реальном времени](https://hushryn.github.io/emphic-site/cases/event-stream): возобновление потока по курсору, Next.js и PostgreSQL.
-- [Пайплайн проверки и нормализации данных](https://hushryn.github.io/emphic-site/cases/data-pipeline): валидация, карантин и повторная обработка, TypeScript и PostgreSQL.
-
-## Дополнительно
-
-- [Технический обзор](https://hushryn.github.io/emphic-site/llms-full.txt)
+- [Kosha case study](https://hushryn.github.io/emphic-site/projects/kosha/): personal and shared finance, a browser demo, and an assistant playground built with sample inputs.
+- [Kosha live demo](https://hushryn.github.io/kosha-demo/): transactions, spending limits, and savings goals.
+- [AI Lab](https://hushryn.github.io/emphic-site/#lab): examples of evidence checks, streaming response states, and edge request paths.
+- [Technical dossier](https://hushryn.github.io/emphic-site/llms-full.txt)
+- [GitHub](https://github.com/hushryn)
+- [Contact](https://hushryn.github.io/emphic-site/#contact)

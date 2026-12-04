@@ -1,4 +1,4 @@
-:HL["/emphic-site/_next/static/chunks/0fr41s78l0psc.css","style"]
+:HL["/emphic-site/_next/static/chunks/00x8xy_7pamno.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"PICdE4TApafeqtmr4QpDW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hPml1iR1F_aZHdSTJ2dOa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

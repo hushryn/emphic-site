@@ -1,21 +1,17 @@
-# emphic — техническое описание
+# Emphic — engineering portfolio
 
-emphic разрабатывает ПО для автоматизации и наблюдаемости, а также цифровые системы по запросу команд. Данные в интерактивных демонстрациях иллюстрируют сценарии работы.
+Emphic is the personal portfolio of [hushryn](https://github.com/hushryn), an AI developer and software engineer. It describes work on agents, LLM workflows, bots, and interactive web products.
 
-## Relay
+## Kosha
 
-Relay связывает вызовы моделей, обработку данных и ручные проверки. HTTP API проверяет события по схеме. Очередь повторяет задачи с тем же ключом идемпотентности. Воркеры вызывают инструменты и журналируют этапы исполнения. Доступны облачный доступ и развёртывание в контуре заказчика. Параметры подписки согласуются для пилота.
+[Kosha](https://hushryn.github.io/kosha-demo/) is a finance application for recording transactions, setting spending limits, and tracking savings goals across personal or shared budgets. The public demo uses sample records and is available without an account. The [case study](https://hushryn.github.io/emphic-site/projects/kosha/) covers the problem, design decisions, and an assistant playground.
 
-## Trace
+The playground simulates budget, savings, and recurring-payment questions. The proposed flow reads constrained ledger context, passes typed inputs to a deterministic calculation, and attaches the source to the response. It uses fictional data and scripted responses. The public finance demo and portfolio playground are separate.
 
-Trace собирает события и трассировки в хронологию запроса. OpenTelemetry Collector принимает трассировки сервисов. ClickHouse индексирует события по времени и идентификатору трассировки. Интерфейс выделяет операции на критическом пути. Условия лицензии зависят от числа инстансов и срока поддержки.
+## AI Lab
 
-## Инженерные кейсы
+The lab demonstrates an evidence gate, a stream-versus-batch request flow, and warm-versus-cold edge request paths. These are engineering illustrations. They do not publish measured cloud latencies or model evaluation scores.
 
-- [Маршрутизация запросов между ИИ-агентами](https://hushryn.github.io/emphic-site/cases/agent-routing): тип задачи определяет, какой агент продолжит обработку.
-- [Веб-платформа событий в реальном времени](https://hushryn.github.io/emphic-site/cases/event-stream): единый поток обновлений с восстановлением после разрыва связи.
-- [Пайплайн проверки и нормализации данных](https://hushryn.github.io/emphic-site/cases/data-pipeline): повторяемая обработка файлов с карантином некорректных записей.
+## Implementation
 
-## Как работает витрина
-
-Публичный контент рендерится статически через Next.js. WebGL используется для иллюстрации архитектуры и имеет статический режим. Интерактивные демонстрации работают в браузере.
+The portfolio is exported from Next.js App Router with React and strict TypeScript. CSS provides the responsive design and static reduced-motion presentation. Cloudflare Workers receives contact messages, validates them with Zod, applies rate limits, and stores them in D1. The GitHub Pages edition provides a static version and direct Telegram contact.
