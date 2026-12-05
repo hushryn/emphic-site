@@ -1,0 +1,6 @@
+:HL["/emphic-site/_next/static/chunks/35z68g0hgu-3o.css","style"]
+:HL["/emphic-site/_next/static/media/manrope_cyrillic_wght_normal.p.1hmx3sz6swr8m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/emphic-site/_next/static/media/manrope_latin_wght_normal.p.1p_a2k8qd5zhp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"ru","h":112,"c":"$Q2"}]]
+0:{"b":"NhPNxzEB73FBjzss64lzO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
